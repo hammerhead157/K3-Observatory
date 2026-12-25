@@ -1,0 +1,23 @@
+{
+  "catalog": "CHIME/FRB Catalog 2 v20251231",
+  "catalog_rows": 5045,
+  "unique_events": 4539,
+  "repeating_sources": 83,
+  "valid_sky": 4509,
+  "quality_and_dm_eligible": 4069,
+  "calibration_events": 3329,
+  "evaluation_events": 740,
+  "calibration_sources": 2584,
+  "evaluation_sources": 684,
+  "source_overlap": 0,
+  "flag_counts": {
+    "within": 727,
+    "low": 5,
+    "high": 8
+  },
+  "low_dm": 146.35148137958777,
+  "high_dm": 2043.3321215421213,
+  "input_sha256": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48",
+  "frozen_scores_sha256": "11aa5e11c3ab16d6d567a057fc7acd9cd8bf55417a126c135979b287ec278cd4",
+  "limitations": "Exploratory identity-masked screening only. No alien class labels, no ET detection, no calibrated population-level probability, no exposure/redshift model, no independent astronomical validation. Tail DM is often ordinary propagation. This checks process and catalog accounting, not technology."
+}

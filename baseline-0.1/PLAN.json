@@ -1,0 +1,10 @@
+{
+  "version": "0.1",
+  "purpose": "Descriptive public FRB catalog audit and source-disjoint identity-masked numeric screening; not a search result for alien technology.",
+  "source": "https://assets.chime-frb.ca/catalogs/catalog2/releases/20251231/data/chimefrbcat2.csv",
+  "sha256": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48",
+  "expectedRows": 5045,
+  "expectedEvents": 4539,
+  "expectedRepeaters": 83,
+  "method": "One representative per event, smallest integer sub_num; entire event excluded from numeric screening if any row has excluded_flag or sidelobe_flag other than 0. Require valid sky coordinates and positive finite DM; missing values stay missing. Source key repeater_name else tns_name. SHA256 K3-v01|source key mod 5: bucket 0 evaluation; other buckets calibration. No source crossover. Compute calibration DM empirical 1st and 99th percentiles using linear interpolation. Freeze thresholds; score anonymous evaluation feature values; reveal names after score freeze. Report counts, no inference about artificial origin, no p-values, no confirmed ET labels. No tuning or cross-match yet. Sky map descriptive of survey exposure only."
+}

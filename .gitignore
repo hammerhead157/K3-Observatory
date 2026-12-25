@@ -1,0 +1,40 @@
+# Raw and derived astronomy data: excluded until exact rights review
+baseline-0.1/chimefrbcat2.csv
+baseline-0.1/MASKED-SCORES.json
+baseline-0.1/K3-Workbench.html
+crossmatch/mo-table1-transcribed.csv
+crossmatch/crossmatch.json
+DATA.json
+catalog-audit.json
+K3-Observatory-0.2.html
+test-*.json
+preview*.png
+UI-TEST-*.json
+*.zip
+
+# Local config / credentials / environments
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+credentials*
+secrets*
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Do not copy any archive, chat export or personal files into this repo.
+conversations*.json
+chat.html
+*.xls
+*.xlsx
+.obsidian/
+

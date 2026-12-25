@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "d675ba686e7dc8101df211a43de579dfbe35e64950025b227be7d07edd2a709e",
+  "calibration_events": 3329,
+  "low_dm": 146.35148137958777,
+  "high_dm": 2043.3321215421213,
+  "evaluation_count": 740,
+  "measurement": "representative fitburst DM, pc cm^-3"
+}
